@@ -17,6 +17,42 @@
       "interes": "Talleres",
       "comentario": "Interesado en talleres de emprendimiento rural.",
       "fechaRegistro": "2025-06-15T10:15:00.000Z"
+    },
+    {
+      "nombre": "laura martinez",
+      "correo": "correo@gmai.com",
+      "telefono": "3257321295",
+      "interes": "Productos agricolas",
+      "comentario": "dsadasdasfadgsdgbsfb",
+      "fechaRegistro": "2026-06-06T15:24:50.816Z",
+      "id": 3
+    },
+    {
+      "nombre": "ana perez",
+      "correo": "correo@ejemplo.com",
+      "telefono": "3257321295",
+      "interes": "Talleres",
+      "comentario": "dsahdasdjasfjaldfajsdigfjgagfs",
+      "fechaRegistro": "2026-06-06T16:24:03.295Z",
+      "id": 4
+    },
+    {
+      "nombre": "carlos javier gomez ",
+      "correo": "cewqiew@correo.com",
+      "telefono": "3257321295",
+      "interes": "Productos agricolas",
+      "comentario": "hola hola hola hola hola ",
+      "fechaRegistro": "2026-06-06T16:45:59.599Z",
+      "id": 5
+    },
+    {
+      "nombre": "camila yepes",
+      "correo": "camila@correo.com",
+      "telefono": "3257321278",
+      "interes": "Productos agricolas",
+      "comentario": "dsafasfagadgadfsagfa",
+      "fechaRegistro": "2026-06-06T16:48:29.404Z",
+      "id": 6
     }
   ],
   "bitacora": [
@@ -43,55 +79,67 @@
       "estado": "corregido",
       "prioridad": "alta",
       "evidencia": "evidencias/json-server/api-visitantes.png"
+    },
+    {
+      "fecha": "2026-06-06",
+      "tipo": "Base de datos",
+      "esperado": "fcasfagvadgvd",
+      "obtenido": "sgdsgrfdgfdsgs",
+      "error": "sin error",
+      "correccion": "bien ",
+      "estado": "corregido",
+      "prioridad": "media",
+      "evidencia": "",
+      "id": 3
     }
   ],
   "checklist": [
     {
       "id": 1,
       "requisito": "El proyecto ejecuta correctamente con npm run start.",
-      "cumple": false,
+      "cumple": true,
       "evidencia": ""
     },
     {
       "id": 2,
       "requisito": "La base de datos JSON Server responde en http://localhost:3001.",
-      "cumple": false,
+      "cumple": true,
       "evidencia": ""
     },
     {
       "id": 3,
       "requisito": "El formulario valida campos obligatorios.",
-      "cumple": false,
+      "cumple": true,
       "evidencia": ""
     },
     {
       "id": 4,
       "requisito": "Los datos se guardan correctamente en db.json mediante la API.",
-      "cumple": false,
+      "cumple": true,
       "evidencia": ""
     },
     {
       "id": 5,
       "requisito": "La bitacora registra pruebas, errores y correcciones.",
-      "cumple": false,
+      "cumple": true,
       "evidencia": ""
     },
     {
       "id": 6,
       "requisito": "El README_ENTREGA.md contiene documentacion tecnica completa.",
-      "cumple": false,
+      "cumple": true,
       "evidencia": ""
     },
     {
       "id": 7,
       "requisito": "La consola del navegador no muestra errores criticos.",
-      "cumple": false,
+      "cumple": true,
       "evidencia": ""
     },
     {
       "id": 8,
       "requisito": "El diseno se adapta a vista movil.",
-      "cumple": false,
+      "cumple": true,
       "evidencia": ""
     },
     {
@@ -118,5 +166,20 @@
       "correcciones": "Completar segun las correcciones realizadas por el estudiante.",
       "aprendizaje": "Completar con reflexion personal o del equipo."
     }
+  ],
+  "pruebas": [
+    {
+      "id": 3,
+      "fecha": "2026-06-06",
+      "tipo": "Responsive",
+      "esperado": "La interfaz debe adaptarse correctamente a dispositivos móviles.",
+      "obtenido": "Los componentes se ajustaron sin desbordamientos.",
+      "error": "No se encontraron errores críticos.",
+      "correccion": "Se verificó el uso de Bootstrap responsive.",
+      "estado": "corregido",
+      "prioridad": "media",
+      "evidencia": "evidencias/responsive/vista-movil.png"
+    },
+    {}
   ]
 }
