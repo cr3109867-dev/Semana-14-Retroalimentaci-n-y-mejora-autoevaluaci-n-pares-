@@ -1,60 +1,56 @@
-# Decisiones tecnicas del proyecto
+Decisiones técnicas – Mejora incremental
+1. Validación de comentarios
+Problema detectado: El sistema permitía comentarios demasiado cortos o inapropiados.
 
-En este archivo debes explicar por que tomaste ciertas decisiones durante el desarrollo o mejora del proyecto.
+Corrección aplicada: Se implementó la función validarComentario() en validaciones.js para controlar longitud mínima y palabras prohibidas.
 
-## Decision 1
+Evidencia:
 
-**Decision tomada:**
-Implementar validaciones para nombre, correo electronico y telefono en el formulario de visitantes.
+Antes: comentarios inválidos aceptados.
 
-**Motivo:**
-Garantizar que los datos ingresados por los usuarios sean correctos antes de almacenarlos en la base de datos.
+Después: comentarios rechazados correctamente.
 
-**Archivo o seccion modificada:**
-src/js/validaciones.js y src/js/visitantes.js
 
-**Evidencia:**
-evidencias/pruebas/formulario-validado.png
 
-## Decision 2
+Impacto: Mejora la calidad de los datos y refuerza la seguridad del sistema.
 
-**Decision tomada:**
-Utilizar JSON Server como base de datos local para almacenar visitantes, bitacora, checklist y exposicion.
+2. Mejora responsive
+Problema detectado: En pantallas pequeñas, el formulario y el menú se descuadraban.
 
-**Motivo:**
-Permite simular una API REST sin necesidad de configurar un servidor o una base de datos real, facilitando el desarrollo y las pruebas.
+Corrección aplicada: Se añadieron reglas CSS con @media (max-width: 768px) en styles.css para reorganizar el menú y compactar el formulario.
 
-**Archivo o seccion modificada:**
-db.json y src/js/api.js
+Evidencia:
 
-**Evidencia:**
-evidencias/json-server/api-funcionando.png
+Antes: elementos desordenados en móvil.
 
-## Decision 3
+Después: formulario y menú adaptados correctamente.
 
-**Decision tomada:**
-Implementar un dashboard con Chart.js para visualizar el estado de las pruebas registradas.
 
-**Motivo:**
-Facilitar el seguimiento del avance del proyecto mediante informacion visual y estadisticas resumidas.
 
-**Archivo o seccion modificada:**
-src/js/dashboard.js
+Impacto: Mejor experiencia de usuario en dispositivos móviles y cumplimiento de buenas prácticas de accesibilidad.
 
-**Evidencia:**
-evidencias/pruebas/dashboard-grafico.png
+3. Alertas personalizadas con SweetAlert2
+Problema detectado: Las alertas eran básicas y poco claras.
 
-## Mejora incremental aplicada
+Corrección aplicada: Se personalizaron las funciones mostrarExito y mostrarError en ui.js para incluir íconos, colores y estilos con SweetAlert2.
 
-Se agrego una nueva validacion para el campo comentario mediante la funcion `validarComentario()`.
+Evidencia:
 
-La mejora exige que el comentario tenga minimo 10 caracteres y evita el registro de palabras ofensivas basicas. Esta modificacion permite mejorar la calidad de la informacion almacenada y evita contenido inapropiado dentro del sistema.
+Antes: alertas simples sin íconos.
 
-**Archivos modificados:**
+Después: alertas con íconos y estilos personalizados.
 
-* src/js/validaciones.js
-* src/js/visitantes.js
 
-**Resultado obtenido:**
 
-El sistema ahora rechaza comentarios demasiado cortos o con palabras prohibidas y solo permite registrar informacion que cumpla las reglas definidas.
+Impacto: Mejora la claridad de los mensajes al usuario y refuerza la calidad visual del proyecto.
+
+Conclusión
+Las mejoras incrementales aplicadas demuestran la capacidad de evolucionar el proyecto de manera profesional:
+
+Validación de comentarios para datos más confiables.
+
+Diseño responsive para mejor experiencia en móviles.
+
+Alertas personalizadas para comunicación más clara con el usuario.
+
+Estas decisiones técnicas fortalecen la calidad, usabilidad y presentación del sistema.
