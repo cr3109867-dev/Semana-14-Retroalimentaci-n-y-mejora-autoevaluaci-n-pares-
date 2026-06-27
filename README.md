@@ -387,17 +387,17 @@ Entrega una carpeta comprimida `.zip` o un enlace al repositorio. El proyecto de
 
 ## 13. Antes de entregar, revisa
 
-- [ ] Ejecute `npm install` sin errores.
-- [ ] Ejecute `npm run start` y abrio el sitio.
-- [ ] JSON Server funciono en `http://localhost:3001`.
-- [ ] Probe el formulario.
-- [ ] Registre minimo tres pruebas en la bitacora.
-- [ ] Complete `README_ENTREGA.md`.
-- [ ] Complete `docs/bitacora-validacion.md`.
-- [ ] Complete `docs/checklist-requisitos.md`.
-- [ ] Complete `docs/guion-exposicion.md`.
+- [x ] Ejecute `npm install` sin errores.
+- [ x] Ejecute `npm run start` y abrio el sitio.
+- [x ] JSON Server funciono en `http://localhost:3001`.
+- [ x] Probe el formulario.
+- [x ] Registre minimo tres pruebas en la bitacora.
+- [x ] Complete `README_ENTREGA.md`.
+- [x ] Complete `docs/bitacora-validacion.md`.
+- [x ] Complete `docs/checklist-requisitos.md`.
+- [ x] Complete `docs/guion-exposicion.md`.
 - [ ] Tome capturas de evidencia.
-- [ ] Revise la consola del navegador.
+- [x ] Revise la consola del navegador.
 - [ ] Prepare una explicacion breve para exponer.
 
 ---
